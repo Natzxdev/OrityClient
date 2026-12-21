@@ -4,6 +4,7 @@
   "_author_profile": "https://github.com/Natzxdev",
   "_license": "See LICENSE (OrityClient Additional Attribution & Protection Terms + MIT)",
   "key.categories.orityclient": "OrityClient",
+  "key.category.orityclient.main": "OrityClient",
   "key.orityclient.fullbright": "Alternar Fullbright",
   "key.orityclient.settings": "Abrir ajustes de OrityClient",
   "orityclient.title": "OrityClient",

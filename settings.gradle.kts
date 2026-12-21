@@ -22,7 +22,7 @@ plugins {
 stonecutter {
     create(rootProject) {
         // 1.21.x uses Java 21, the year-based 26.x releases use Java 25.
-        versions("1.21.1", "1.21.4", "1.21.8")
+        versions("1.21.1", "1.21.4", "1.21.8", "1.21.11")
         vcsVersion = "1.21.8"
     }
 }
