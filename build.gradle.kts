@@ -20,7 +20,6 @@ group = property("maven_group") as String
 base { archivesName.set("orityclient") }
 
 repositories {
-    maven("https://maven.terraformersmc.com/")
 }
 
 dependencies {
@@ -31,7 +30,6 @@ dependencies {
     }
     modImplementation("net.fabricmc:fabric-loader:${property("loader_version")}")
     modImplementation("net.fabricmc.fabric-api:fabric-api:${property("fabric_version")}")
-    modCompileOnly("com.terraformersmc:modmenu:${property("modmenu_version")}")
 }
 
 tasks.processResources {
