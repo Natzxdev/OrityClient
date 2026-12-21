@@ -18,6 +18,7 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
+import net.minecraft.resources.ResourceLocation;
 import org.lwjgl.glfw.GLFW;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -37,11 +38,15 @@ public final class OrityClient implements ClientModInitializer {
         OrityThemeManager.get().setById(OrityConfig.get().theme);
         RenderBackendManager.get().init(OrityConfig.get().backend);
 
-        // NOTE: since 1.21.9 the key category is a KeyMapping.Category object instead of a String.
-        // Handle it with a Stonecutter conditional per version.
+        // Since 1.21.9 a key category is an object instead of a String; Stonecutter picks the right one.
+        //? if >=1.21.9 {
+        /*KeyMapping.Category category = KeyMapping.Category.register(
+                ResourceLocation.fromNamespaceAndPath(MOD_ID, "main"));
+        *///?} else {
+        String category = "key.categories.orityclient";
+        //?}
         fullbrightKey = KeyBindingHelper.registerKeyBinding(new KeyMapping(
-                "key.orityclient.fullbright", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_B,
-                "key.categories.orityclient"));
+                "key.orityclient.fullbright", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_B, category));
 
         ClientTickEvents.END_CLIENT_TICK.register(this::onTick);
         LOGGER.info("OrityClient by Natzxdev - https://github.com/Natzxdev/OrityClient");
