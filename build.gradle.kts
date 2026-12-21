@@ -7,7 +7,7 @@
  */
 
 plugins {
-    id("fabric-loom") version "1.11-SNAPSHOT"
+    id("fabric-loom") version "1.15.5"
     id("maven-publish")
 }
 
