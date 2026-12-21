@@ -1,0 +1,15 @@
+{
+  "_copyright": "Copyright (c) 2026 Natzxdev (https://github.com/Natzxdev)",
+  "_repository": "https://github.com/Natzxdev/OrityClient",
+  "_author_profile": "https://github.com/Natzxdev",
+  "_license": "See LICENSE (OrityClient Additional Attribution & Protection Terms + MIT)",
+  "required": true,
+  "package": "com.natzxdev.orityclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "OptionInstanceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

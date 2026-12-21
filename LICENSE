@@ -1,0 +1,55 @@
+OrityClient
+Copyright (c) 2026 Natzxdev (https://github.com/Natzxdev)
+Canonical Permanent Repository: https://github.com/Natzxdev/OrityClient
+
+Required Notice: Copyright (c) 2026 Natzxdev (https://github.com/Natzxdev) - OrityClient (https://github.com/Natzxdev/OrityClient)
+Required Notice: OrityClient is an original Minecraft Fabric client/core-mod by Natzxdev. Every fork, repackage, binary distribution, mirror, or derivative work MUST preserve this notice and link back to the permanent repository.
+
+# OrityClient Additional Attribution & Protection Terms
+
+OrityClient is an original project written and maintained by Natzxdev.
+
+Canonical permanent repository:
+https://github.com/Natzxdev/OrityClient
+
+Author profile:
+https://github.com/Natzxdev
+
+Every copy, fork, source distribution, compiled JAR, repackaged build, launcher bundle, mirror, modpack inclusion, or derivative work of OrityClient MUST:
+
+1. Keep the Required Notice lines above intact, verbatim, including the name "Natxzdev", the profile link https://github.com/Natzxdev, and the canonical repository link https://github.com/Natzxdev/OrityClient.
+2. Keep this LICENSE file intact in every source distribution and include it (or a direct link to it) in every binary/JAR distribution, mod metadata, download page, and repository.
+3. Clearly state that the work is based on OrityClient by Natzxdev and link back to https://github.com/Natzxdev/OrityClient.
+4. Preserve attribution in fabric.mod.json metadata, mod menu credits/about screen, source file headers, and release notes where applicable.
+5. Not claim OrityClient, its code, assets, UI design, render backend, or optimization systems as their own original work.
+6. Not remove, hide, shorten, obfuscate, or alter the Required Notice or Natzxdev attribution in any copy.
+7. Not use the names "OrityClient", "Ority", "OrityRust", or associated logos/icons/designs to imply that a fork, repost, build, or website is official, endorsed, or affiliated with Natzxdev without written permission.
+8. Clearly label unauthorized forks as "Unofficial Fork of OrityClient" beside the product name on the download page, store listing, title screen, and about screen. Unauthorized forks must not use the official OrityClient icon/logo as their own.
+9. Not distribute OrityClient or any modified build bundled with malware, viruses, RATs, session stealers, keyloggers, crypto miners, backdoors, hidden telemetry, malicious installers, or deceptive download wrappers.
+10. Not sell, paywall, rent, or gate OrityClient or its builds behind paid tiers, ads, sponsor locks, or paid access without written permission from Natzxdev, and never resell repackaged builds while stripping attribution.
+11. Not mirror or repost a binary/source copy as the primary source of truth while pretending the canonical repository is elsewhere. Any mirror must link back to https://github.com/Natzxdev/OrityClient as the permanent upstream.
+12. Never place OrityClient into a product under another license in a way that removes, weakens, or replaces this Required Notice or the attribution and protection terms above.
+
+Removing, hiding, or altering the Required Notice lines, or failing to follow these additional terms, is a violation of this license. Upon violation, all permissions granted to the violator under this license terminate immediately. Natzxdev may file DMCA takedown requests, abuse reports, malware reports, and platform takedowns with code hosts, mod registries, CDNs, hosting providers, app stores, search engines, and browser safe-browsing programs.
+
+# MIT License
+
+Copyright (c) 2026 Natzxdev (https://github.com/Natzxdev)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

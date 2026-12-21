@@ -1,0 +1,58 @@
+{
+  "_copyright": "Copyright (c) 2026 Natzxdev (https://github.com/Natzxdev)",
+  "_repository": "https://github.com/Natzxdev/OrityClient",
+  "_author_profile": "https://github.com/Natzxdev",
+  "_license": "See LICENSE (OrityClient Additional Attribution & Protection Terms + MIT)",
+  "schemaVersion": 1,
+  "id": "orityclient",
+  "version": "${version}",
+  "name": "OrityClient",
+  "description": "An optimization client/core-mod for Minecraft Java by Natzxdev. Dual OpenGL/Vulkan render backend, Iris-friendly, built-in Fullbright and a themeable settings UI.",
+  "authors": [
+    {
+      "name": "Natzxdev",
+      "contact": {
+        "homepage": "https://github.com/Natzxdev"
+      }
+    }
+  ],
+  "contact": {
+    "homepage": "https://github.com/Natzxdev/OrityClient",
+    "sources": "https://github.com/Natzxdev/OrityClient",
+    "issues": "https://github.com/Natzxdev/OrityClient/issues",
+    "donate": "https://sociabuzz.com/natzxdev/tribe"
+  },
+  "custom": {
+    "orityclient:attribution": "Based on OrityClient by Natzxdev - https://github.com/Natzxdev/OrityClient",
+    "modmenu": {
+      "links": {
+        "OrityClient Repository": "https://github.com/Natzxdev/OrityClient",
+        "Author (Natzxdev)": "https://github.com/Natzxdev",
+        "Donate (SociaBuzz)": "https://sociabuzz.com/natzxdev/tribe"
+      }
+    }
+  },
+  "license": [
+    "MIT",
+    "OrityClient Additional Attribution & Protection Terms"
+  ],
+  "icon": "assets/orityclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.natzxdev.orityclient.OrityClient"
+    ]
+  },
+  "mixins": [
+    "orityclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~${mc}",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "iris": "*",
+    "modmenu": "*"
+  }
+}
