@@ -80,7 +80,7 @@ One source tree is shared across versions with [Stonecutter](https://stonecutter
 Fill in `fabric_version` and `modmenu_version` in each `versions/<mc>/gradle.properties`, then run:
 
 ```bash
-gradle chiseledBuild
+gradle build
 ```
 
 JARs are written to `versions/<mc>/build/libs/`.
