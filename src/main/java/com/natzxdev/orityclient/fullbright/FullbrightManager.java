@@ -36,6 +36,14 @@ public final class FullbrightManager {
     private boolean auto = true;
     private boolean effectApplied;
 
+    /** The singleton can be created before the config file is read, so OrityClient calls this once it is loaded. */
+    public void reloadFromConfig() {
+        enabled = OrityConfig.get().fullbright;
+        mode = parse(OrityConfig.get().fullbrightMode);
+        intensity = clamp(OrityConfig.get().fullbrightIntensity);
+        auto = OrityConfig.get().fullbrightAuto;
+    }
+
     public void toggle(Minecraft mc) {
         enabled = !enabled;
         OrityConfig.get().fullbright = enabled;
@@ -101,7 +109,13 @@ public final class FullbrightManager {
         OrityConfig.save();
     }
 
-    public void setAuto(boolean a) { auto = a; }
+    public void setAuto(boolean a) {
+        auto = a;
+        OrityConfig.get().fullbrightAuto = a;
+        OrityConfig.save();
+    }
+
+    public boolean isAuto() { return auto; }
 
     private static int clamp(int v) { return Math.max(0, Math.min(100, v)); }
 

@@ -28,6 +28,14 @@ public final class OrityConfig {
     public boolean fullbright = false;
     public String fullbrightMode = "VANILLA";
     public int fullbrightIntensity = 100;
+    public boolean dynamicFps = true;
+    public int dynamicFpsLimit = 15;
+    public boolean adaptiveRd = false;
+    public int adaptiveTargetFps = 40;
+    public int adaptiveMaxRd = 12;
+    public boolean freeMemory = false;
+    public boolean autoPickup = false;
+    public boolean fullbrightAuto = true;
 
     public static OrityConfig get() { return instance; }
 

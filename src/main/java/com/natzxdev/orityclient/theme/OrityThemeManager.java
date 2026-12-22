@@ -18,7 +18,6 @@ import java.util.List;
  * Colors come from the OrityClient design spec; Frost Glass is translucent.
  */
 public final class OrityThemeManager {
-    private static final OrityThemeManager INSTANCE = new OrityThemeManager();
     public static OrityThemeManager get() { return INSTANCE; }
 
     public static final OrityTheme MIDNIGHT = new OrityTheme("midnight", "orityclient.theme.midnight",
@@ -31,6 +30,9 @@ public final class OrityThemeManager {
             rgb(0x130F1D), rgb(0x1B1628), rgb(0x251E36), rgb(0x332A49), rgb(0xA855F7), rgb(0xEEE8F8), rgb(0x9990AD), false);
     public static final OrityTheme FROST = new OrityTheme("frost", "orityclient.theme.frost",
             argb(0x99, 0x10141C), argb(0x66, 0xFFFFFF), argb(0x88, 0xFFFFFF), argb(0x55, 0xFFFFFF), rgb(0x7DD3FC), rgb(0xFFFFFF), argb(0xBB, 0xFFFFFF), true);
+
+    // Must stay below the theme constants: the constructor reads them.
+    private static final OrityThemeManager INSTANCE = new OrityThemeManager();
 
     private final List<OrityTheme> all = List.of(MIDNIGHT, EMERALD, CRIMSON, AMETHYST, FROST);
     private OrityTheme current = MIDNIGHT;

@@ -1,8 +1,4 @@
 {
-  "_copyright": "Copyright (c) 2026 Natzxdev (https://github.com/Natzxdev)",
-  "_repository": "https://github.com/Natzxdev/OrityClient",
-  "_author_profile": "https://github.com/Natzxdev",
-  "_license": "See LICENSE (OrityClient Additional Attribution & Protection Terms + MIT)",
   "schemaVersion": 1,
   "id": "orityclient",
   "version": "${version}",
@@ -30,7 +26,11 @@
         "Author (Natzxdev)": "https://github.com/Natzxdev",
         "Donate (SociaBuzz)": "https://sociabuzz.com/natzxdev/tribe"
       }
-    }
+    },
+    "orityclient:copyright": "Copyright (c) 2026 Natzxdev (https://github.com/Natzxdev)",
+    "orityclient:repository": "https://github.com/Natzxdev/OrityClient",
+    "orityclient:author_profile": "https://github.com/Natzxdev",
+    "orityclient:license": "See LICENSE (OrityClient Additional Attribution & Protection Terms + MIT)"
   },
   "license": [
     "MIT",

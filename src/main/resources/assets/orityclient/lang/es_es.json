@@ -4,7 +4,6 @@
   "_author_profile": "https://github.com/Natzxdev",
   "_license": "See LICENSE (OrityClient Additional Attribution & Protection Terms + MIT)",
   "key.categories.orityclient": "OrityClient",
-  "key.category.orityclient.main": "OrityClient",
   "key.orityclient.fullbright": "Alternar Fullbright",
   "key.orityclient.settings": "Abrir ajustes de OrityClient",
   "orityclient.title": "OrityClient",
@@ -23,5 +22,6 @@
   "orityclient.theme.amethyst": "Royal Amethyst",
   "orityclient.theme.frost": "Frost Glass",
   "orityclient.theme.changed": "Tema: %s",
-  "orityclient.donate": "Apoya OrityClient"
+  "orityclient.donate": "Apoya OrityClient",
+  "key.category.orityclient.main": "OrityClient"
 }
