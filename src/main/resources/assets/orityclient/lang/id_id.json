@@ -103,5 +103,18 @@
   "orityclient.opt.link_author": "Profil pembuat",
   "orityclient.opt.link_site": "Situs web",
   "orityclient.opt.link_launcher": "Ority Launcher (Android)",
-  "orityclient.opt.link_donate": "Donasi"
+  "orityclient.opt.link_donate": "Donasi",
+  "orityclient.opt.smoothchunks": "Pemuatan chunk halus",
+  "orityclient.opt.smoothchunks.desc": "Setelah masuk dunia, jarak render naik bertahap, bukan sekaligus, supaya tidak freeze saat chunk dibuat",
+  "orityclient.opt.entcull": "Culling entitas",
+  "orityclient.opt.entcull.desc": "Tidak menggambar entitas yang terlalu jauh. Lebih sedikit entitas berarti FPS lebih tinggi",
+  "orityclient.opt.entocc": "Sembunyikan entitas di balik dinding",
+  "orityclient.opt.entocc.desc": "Tidak menggambar entitas yang tertutup blok padat",
+  "orityclient.opt.entcull_dist": "Jarak culling entitas",
+  "orityclient.opt.entcull_dist.desc": "Entitas yang lebih jauh dari ini tidak digambar",
+  "orityclient.opt.partcull": "Culling partikel",
+  "orityclient.opt.partcull.desc": "Tidak membuat partikel yang muncul jauh darimu",
+  "orityclient.opt.partcull_dist": "Jarak culling partikel",
+  "orityclient.opt.partcull_dist.desc": "Partikel yang lebih jauh dari ini tidak dibuat",
+  "orityclient.ui.light": "Mesin cahaya: %s"
 }

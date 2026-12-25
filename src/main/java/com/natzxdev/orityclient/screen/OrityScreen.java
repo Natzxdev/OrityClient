@@ -17,11 +17,10 @@ import com.natzxdev.orityclient.performance.PerformanceManager.Preset;
 import com.natzxdev.orityclient.render.RenderBackendManager;
 import com.natzxdev.orityclient.theme.OrityTheme;
 import com.natzxdev.orityclient.theme.OrityThemeManager;
+import com.natzxdev.orityclient.util.OptionUtil;
 import net.fabricmc.loader.api.FabricLoader;
-import net.minecraft.client.CloudStatus;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Options;
-import net.minecraft.client.ParticleStatus;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.AbstractSliderButton;
 import net.minecraft.client.gui.components.AbstractWidget;
@@ -203,6 +202,14 @@ public final class OrityScreen extends Screen {
                         v -> { c.adaptiveMaxRd = v; OrityConfig.save(); }, v -> String.valueOf(v)));
                 l.add(new ToggleRow("freemem", () -> c.freeMemory, b -> { c.freeMemory = b; OrityConfig.save(); }));
                 l.add(new ToggleRow("autopickup", () -> c.autoPickup, b -> { c.autoPickup = b; OrityConfig.save(); }));
+                l.add(new ToggleRow("smoothchunks", () -> c.smoothChunks, b -> { c.smoothChunks = b; OrityConfig.save(); }));
+                l.add(new ToggleRow("entcull", () -> c.entityCulling, b -> { c.entityCulling = b; OrityConfig.save(); }));
+                l.add(new ToggleRow("entocc", () -> c.entityOcclusion, b -> { c.entityOcclusion = b; OrityConfig.save(); }));
+                l.add(new SliderRow("entcull_dist", 32, 256, 16, () -> c.entityCullDistance,
+                        v -> { c.entityCullDistance = v; OrityConfig.save(); }, v -> String.valueOf(v)));
+                l.add(new ToggleRow("partcull", () -> c.particleCulling, b -> { c.particleCulling = b; OrityConfig.save(); }));
+                l.add(new SliderRow("partcull_dist", 16, 128, 8, () -> c.particleDistance,
+                        v -> { c.particleDistance = v; OrityConfig.save(); }, v -> String.valueOf(v)));
             }
             case VIDEO -> {
                 l.add(new SliderRow("rd", 2, 32, 1, () -> o.renderDistance().get(),
@@ -215,10 +222,10 @@ public final class OrityScreen extends Screen {
                 l.add(new ToggleRow("vsync", () -> o.enableVsync().get(), b -> o.enableVsync().set(b)));
                 l.add(new CycleRow("particles",
                         List.of("orityclient.opt.p.all", "orityclient.opt.p.decreased", "orityclient.opt.p.minimal"),
-                        () -> o.particles().get().ordinal(), i -> o.particles().set(ParticleStatus.values()[i])));
+                        () -> OptionUtil.ordinal(o.particles()), i -> OptionUtil.setOrdinal(o.particles(), i)));
                 l.add(new CycleRow("clouds",
                         List.of("orityclient.opt.c.off", "orityclient.opt.c.fast", "orityclient.opt.c.fancy"),
-                        () -> o.cloudStatus().get().ordinal(), i -> o.cloudStatus().set(CloudStatus.values()[i])));
+                        () -> OptionUtil.ordinal(o.cloudStatus()), i -> OptionUtil.setOrdinal(o.cloudStatus(), i)));
                 l.add(new ToggleRow("ao", () -> o.ambientOcclusion().get(), b -> o.ambientOcclusion().set(b)));
                 l.add(new ToggleRow("shadows", () -> o.entityShadows().get(), b -> o.entityShadows().set(b)));
                 l.add(new SliderRow("blend", 0, 7, 1, () -> o.biomeBlendRadius().get(),
@@ -245,6 +252,9 @@ public final class OrityScreen extends Screen {
                         () -> "VULKAN".equals(c.backend) ? 1 : 0,
                         i -> RenderBackendManager.get().request(RenderBackendManager.Type.values()[i])));
                 l.add(new InfoRow(null, I18n.get("orityclient.ui.compat", PerformanceManager.get().rendererLabel())));
+                String light = FabricLoader.getInstance().isModLoaded("scalablelux") ? "ScalableLux"
+                        : FabricLoader.getInstance().isModLoaded("starlight") ? "Starlight" : "Vanilla";
+                l.add(new InfoRow(null, I18n.get("orityclient.ui.light", light)));
             }
             case THEME -> {
                 for (OrityTheme th : tm.all()) l.add(new ThemeRow(th));
@@ -348,6 +358,7 @@ public final class OrityScreen extends Screen {
     public void onClose() {
         OrityConfig.save();
         if (minecraft != null) {
+            PerformanceManager.get().restore(minecraft);
             minecraft.options.save();
             minecraft.setScreen(parent);
         }

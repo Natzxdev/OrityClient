@@ -44,7 +44,8 @@
     ]
   },
   "mixins": [
-    "orityclient.mixins.json"
+    "orityclient.mixins.json",
+    "orityclient.optimize.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.16.0",

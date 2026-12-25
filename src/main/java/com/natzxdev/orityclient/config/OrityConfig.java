@@ -35,6 +35,12 @@ public final class OrityConfig {
     public int adaptiveMaxRd = 12;
     public boolean freeMemory = false;
     public boolean autoPickup = false;
+    public boolean entityCulling = true;
+    public boolean entityOcclusion = true;
+    public int entityCullDistance = 128;
+    public boolean particleCulling = true;
+    public int particleDistance = 48;
+    public boolean smoothChunks = true;
     public boolean fullbrightAuto = true;
 
     public static OrityConfig get() { return instance; }

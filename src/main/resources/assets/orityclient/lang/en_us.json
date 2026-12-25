@@ -103,5 +103,18 @@
   "orityclient.opt.link_author": "Author profile",
   "orityclient.opt.link_site": "Website",
   "orityclient.opt.link_launcher": "Ority Launcher (Android)",
-  "orityclient.opt.link_donate": "Donate"
+  "orityclient.opt.link_donate": "Donate",
+  "orityclient.opt.smoothchunks": "Smooth chunk loading",
+  "orityclient.opt.smoothchunks.desc": "After joining a world, render distance rises step by step instead of all at once, which avoids the freeze while chunks build",
+  "orityclient.opt.entcull": "Entity culling",
+  "orityclient.opt.entcull.desc": "Skips drawing entities that are too far away. Fewer entities drawn means more FPS",
+  "orityclient.opt.entocc": "Hide entities behind walls",
+  "orityclient.opt.entocc.desc": "Skips entities you cannot see because solid blocks are in the way",
+  "orityclient.opt.entcull_dist": "Entity cull distance",
+  "orityclient.opt.entcull_dist.desc": "Entities farther than this are not drawn",
+  "orityclient.opt.partcull": "Particle culling",
+  "orityclient.opt.partcull.desc": "Skips particles that appear far away from you",
+  "orityclient.opt.partcull_dist": "Particle cull distance",
+  "orityclient.opt.partcull_dist.desc": "Particles farther than this are not created",
+  "orityclient.ui.light": "Light engine: %s"
 }
